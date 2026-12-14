@@ -3,6 +3,7 @@ import {onMounted, Ref, ref, watch} from "vue";
 import {FilterMatchMode} from "primevue/api";
 import {Filter} from "../../types/filter";
 import { useMainStore } from "../../stores/mainStore";
+import { logoPath } from "../../global/global";
 
 const store = useMainStore();
 
@@ -55,7 +56,7 @@ const filters = ref({
             <div v-if="typeof slotProps.data[col.name] === 'string'">
               <div class="flex align-items-center">
                 <img 
-                  :src="'logos/' + slotProps.data[col.name] + '.png'" 
+                  :src="logoPath(slotProps.data[col.name])"
                   class="responsive-image p-1" 
                   alt="" 
                   @error="(e) => e.target.src = `logos/${slotProps.data[col.name][0].toLowerCase()}-solid.svg`"

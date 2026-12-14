@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useMainStore } from "../stores/mainStore";
+import { logoPath } from "../global/global";
 import MarkdownParser from "./markdownParser.vue";
 
 const store = useMainStore();
@@ -29,7 +30,7 @@ const createGitHubIssue = () => {
     <h2 class="m-0">{{ store.activeSelection }}</h2>
     <div class="flex align-items-center">
       <img
-        :src="'logos/' + store.activeSelection + '.png'" 
+        :src="logoPath(store.activeSelection)"
         style="display: none"
         alt=""
         class="responsive-image p-1 block"
