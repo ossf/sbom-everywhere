@@ -4,6 +4,8 @@ Home of the OpenSSF SBOM Everywhere SIG. We're glad you're here!
 
 ## Get Involved
 
+New to GitHub? [Make your first catalog or wiki contribution](CONTRIBUTING.md).
+
 *   Official communications occur on the [openssf-sig-sbom](https://lists.openssf.org/g/openssf-sig-sbom) mailing list
     * [Manage your subscriptions to Open SSF mailing lists](https://lists.openssf.org/g/main/subgroups)
 *   We have a [Slack Channel](https://openssf.slack.com/archives/C03GKSYFRC0) for discussion various SBOM related activities
