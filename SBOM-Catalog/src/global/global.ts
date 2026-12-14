@@ -6,6 +6,11 @@ import {Filter} from "../types/filter";
 import {Tool} from "../types/tool";
 import {Tree} from "../types/tree";
 
+export function logoPath(name: string): string {
+    // The SPDX standard and the spdx publisher have different logos.
+    return `logos/${name === 'SPDX' ? 'SPDX-standard' : name}.png`
+}
+
 export function generateTreeObject(filters: Filter[], tools: Tool[]): Tree {
     console.log("Generating tree object")
     const enabledFilters: Filter[] = filters.filter(filter => filter.enabled);

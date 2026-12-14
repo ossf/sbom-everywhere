@@ -3,6 +3,7 @@
 import {onMounted, watch} from "vue";
 import * as d3 from 'd3';
 import { useMainStore } from "../../stores/mainStore";
+import { logoPath } from "../../global/global";
 
 const store = useMainStore();
 
@@ -24,16 +25,17 @@ function loadLogoImage(pattern, d, imageSize) {
 
   // Create a new Image object to test if the PNG exists
   const testImage = new Image();
+  const src = logoPath(d.data.name);
   testImage.onerror = function() {
     // If PNG fails, load the SVG fallback
     image.attr("href", `logos/${d.data.name.charAt(0).toLowerCase()}-solid.svg`);
   };
   testImage.onload = function() {
     // If PNG loads successfully, use it
-    image.attr("href", `logos/${d.data.name}.png`);
+    image.attr("href", src);
   };
   // Start loading the PNG
-  testImage.src = `logos/${d.data.name}.png`;
+  testImage.src = src;
 }
 
 function generateTreeObject() {
