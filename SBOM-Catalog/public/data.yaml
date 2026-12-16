@@ -5067,6 +5067,47 @@
   Types:
     - Analyze
 - Abilities:
+    - Consume
+    - Edit
+  Languages:
+    - Cargo
+    - Go
+    - Maven
+    - Npm
+    - Nuget
+    - Pypi
+  License: Apache-2.0
+  Link: https://git.opencbom.com/opencbom/opencbom
+  Name: opencbom
+  Publisher: opencbom
+  Source: AI & human reviewed
+  Standards:
+    - SPDX
+    - CycloneDX
+  Summary: 'opencbom is an open registry of the cryptography found in open-source packages,
+    with a command-line tool that adds this information to an existing SBOM.
+
+
+    Key Features:
+
+    - Reads CycloneDX (1.3 or later) and SPDX 2.x JSON SBOMs and returns the same document
+    with the quantum-vulnerable and post-quantum algorithms found in each package
+
+    - Adds a reference from each component to its Cryptography Bill of Materials (CBOM)
+    in CycloneDX format
+
+    - Reports packages that could not be analysed separately from packages where nothing
+    was found
+
+    - Works in a pipeline through stdin and stdout
+
+
+    The command looks up package names at opencbom.com, so it needs a network connection.
+    The registry data is available under CC BY 4.0. An empty result does not show that
+    a package contains no cryptography.'
+  Types:
+    - Analyze
+- Abilities:
     - Generate
   Languages:
     - Cargo
