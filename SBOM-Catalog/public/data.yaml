@@ -4740,6 +4740,28 @@
     - Analyze
 - Abilities:
     - Consume
+    - Edit
+    - Validate
+  Languages:
+    - Generic
+  License: Apache-2.0
+  Link: https://github.com/EmbedHarbor/ehbom
+  Name: ehbom
+  Publisher: EmbedHarbor
+  Source: AI-Generated
+  Standards:
+    - SPDX
+    - CycloneDX
+  Summary: >-
+    ehbom checks CycloneDX JSON and SPDX JSON or JSON-LD files offline. It
+    flags missing component identifiers and gaps in direct dependency
+    evidence. A reviewer can supply verified facts, preview supported edits
+    and save a revision with a receipt. The reviewer can run the checks again
+    or undo the batch. Signed or protected files are read-only.
+  Types:
+    - Analyze
+- Abilities:
+    - Consume
     - Validate
   Languages:
     - Generic
